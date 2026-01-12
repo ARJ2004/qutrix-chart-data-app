@@ -14,3 +14,5 @@ async function bootstrap() {
   await app.listen(process.env.PORT ?? 3000);
 }
 bootstrap();
+
+//This is the main entry point file of the application
